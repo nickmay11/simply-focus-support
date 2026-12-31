@@ -6,7 +6,7 @@ Simply Focus is a simple, private to-do and focus app built to help you choose w
 
 For support, bug reports, feedback, or feature requests, contact:
 
-your-email@example.com
+[nick.may11@yahoo.com](mailto:nick.may11@yahoo.com)
 
 ## Privacy
 
@@ -22,4 +22,4 @@ You can delete tasks inside the app. Deleting the app removes the app's local da
 
 ## Last Updated
 
-June 18, 2026
+December 31, 2026
